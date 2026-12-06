@@ -145,6 +145,7 @@ echo "# My Project" > README.md
 
 ```
 git add .
+// what does this exactly done?
 git commit -m "Initial commit"
 ```
 
