@@ -1,0 +1,23 @@
+# Secrets
+.env
+*.key
+*.pem
+credentials*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor/cache files
+node_modules/
+__pycache__/
+dist/
+build/
+.venv/
+venv/
+
+# Large temporary files
+*.log
+*.tmp
+*.zip
+*.7z
