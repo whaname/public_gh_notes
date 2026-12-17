@@ -1,0 +1,2 @@
+Learning English should use English and exact thing to understand a word, but not Chinese, because there must be confusion and misunderstood for the meaning of the word.
+Like complement, I translate it in Chinese, but I can only remember one meaning of this word in Chinese, use English you can imagine the associated words and tranformation of the word, complete + ment, ment means the process, complement means the process of the complementaion.
